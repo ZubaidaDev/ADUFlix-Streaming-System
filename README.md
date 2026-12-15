@@ -1,6 +1,6 @@
 # ADUFlix Streaming System (Java)
 
-A console-based media streaming system developed for **CSC202: Programming 2** at **Abu Dhabi University**. It simulates a simple streaming platform where users can browse media, watch content, store watch history, and receive recommendations.
+A console-based media streaming system. It simulates a simple streaming platform where users can browse media, watch content, store watch history, and receive recommendations.
 
 ## 🚀 Key Features
 
@@ -33,6 +33,3 @@ java -cp out Main
 
 ## Usage
 This is an **interactive console menu** program. Run it, then follow the on-screen prompts and enter the requested numbers/text in the terminal.
-
-## ⚠️ Notes
-- This repository is shared publicly as a portfolio/class-project reference. If you’re currently taking a similar course, please follow your course’s academic integrity policy.
